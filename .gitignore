@@ -1,0 +1,18 @@
+node_modules/
+coverage/
+dist/
+outputs/
+tmp/
+.env
+.env.*
+
+# PowerPoint/Office lock files
+~$*.pptx
+~$*.docx
+~$*.xlsx
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
